@@ -1,5 +1,5 @@
-Develops an algorithm for searching over Random Utility Representations with different levels of 'experimentation'
-Random Utility (Preference) Models over stochastic choice datasets of n alternatives have a maximum support of n!
+Develops an algorithm for searching over Random Utility Representations with different levels of 'experimentation'.
+Random Utility (Preference) Models over stochastic choice datasets of n alternatives have a maximum support of n!.
 Often a random utility representation doesn't exist. So, suppose that one of the preference rankings within the maximum support is allowed to pick not only their
 maximal alternative from the menu, but rather one of the top 'b' most preferred. 
 
